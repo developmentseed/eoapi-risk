@@ -14,7 +14,7 @@ DateTime==5.5
 decorator==5.1.1
 executing==2.1.0
 fiona==1.10.1
-fonttools==4.54.1
+fonttools==4.60.2
 geopandas==0.13.2
 importlib_metadata==8.5.0
 importlib_resources==6.4.5
